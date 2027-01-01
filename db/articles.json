@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:22:27.957Z",
+  "updatedAt": "2027-01-01T14:25:52.725Z",
   "items": [
     {
       "id": "art-001",
@@ -11,12 +11,12 @@
         "随想",
         "写作"
       ],
-      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing.svg",
       "createdAt": "2026-12-28T10:20:00.000Z",
       "updatedAt": "2026-12-28T10:20:00.000Z",
       "status": "published",
       "pinned": true,
-      "content": "## 又建了一个博客\n\n每隔一两年，我都会冒出「重新搭个博客」的念头。这次没有犹豫太久，因为它不只是一次技术练习，更像给自己的思考留一个**不会消失的抽屉**。\n\n社交平台很好，但它们天生鼓励即时反馈：一个表情、一句反驳、三秒划走。而有些想法需要更长的时间才能成形，需要允许自己写得笨拙一点、慢一点。\n\n> 写作不是把想好的东西记下来，而是借由书写把想法慢慢想清楚。\n\n### 这次想做的几件事\n\n- [x] 用 Markdown 写作，content 与表现分离\n- [x] 把文章放在云端数据仓库，随时可以导出与版本回溯\n- [x] 图片与附件上传云端存储，不为难本地目录\n- [x] 登录认证后即可在浏览器里直接编辑与发布\n- [ ] 坚持写满一整年（加油）\n\n### 关于「博客主题」\n\n站点的名字就叫「博客主题」。听起来像占位符，其实挺合适：主题是会慢慢长出来的，先有地方落笔，才有后来的风格。\n\n如果你想看看这座站点的技术底细，可以从 [把 Markdown 渲染做到舒服](/post/comfortable-markdown-rendering) 和 [云端数据仓库](/post/git-as-cloud-database) 两篇读起。也欢迎先下载一份 [写作清单示例附件](https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/checklist.md) 当作小礼物。\n\n最后，愿我们都能在喧嚣里保留一点安静表达的能力。"
+      "content": "## 又建了一个博客\n\n每隔一两年，我都会冒出「重新搭个博客」的念头。这次没有犹豫太久，因为它不只是一次技术练习，更像给自己的思考留一个**不会消失的抽屉**。\n\n社交平台很好，但它们天生鼓励即时反馈：一个表情、一句反驳、三秒划走。而有些想法需要更长的时间才能成形，需要允许自己写得笨拙一点、慢一点。\n\n> 写作不是把想好的东西记下来，而是借由书写把想法慢慢想清楚。\n\n### 这次想做的几件事\n\n- [x] 用 Markdown 写作，content 与表现分离\n- [x] 把文章放在云端数据仓库，随时可以导出与版本回溯\n- [x] 图片与附件上传云端存储，不为难本地目录\n- [x] 登录认证后即可在浏览器里直接编辑与发布\n- [ ] 坚持写满一整年（加油）\n\n### 关于「博客主题」\n\n站点的名字就叫「博客主题」。听起来像占位符，其实挺合适：主题是会慢慢长出来的，先有地方落笔，才有后来的风格。\n\n如果你想看看这座站点的技术底细，可以从 [把 Markdown 渲染做到舒服](/post/comfortable-markdown-rendering) 和 [云端数据仓库](/post/git-as-cloud-database) 两篇读起。也欢迎先下载一份 [写作清单示例附件](https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/checklist.md) 当作小礼物。\n\n最后，愿我们都能在喧嚣里保留一点安静表达的能力。"
     },
     {
       "id": "art-002",
@@ -27,7 +27,7 @@
         "前端",
         "Markdown"
       ],
-      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown.svg",
       "createdAt": "2026-12-24T09:00:00.000Z",
       "updatedAt": "2026-12-25T12:30:00.000Z",
       "status": "published",
@@ -43,7 +43,7 @@
         "架构",
         "工具"
       ],
-      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud.svg",
       "createdAt": "2026-12-18T15:40:00.000Z",
       "updatedAt": "2026-12-18T15:40:00.000Z",
       "status": "published",
@@ -59,7 +59,7 @@
         "前端",
         "安全"
       ],
-      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto.svg",
       "createdAt": "2026-12-12T20:10:00.000Z",
       "updatedAt": "2026-12-13T08:00:00.000Z",
       "status": "published",
@@ -75,7 +75,7 @@
         "工具",
         "前端"
       ],
-      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-tools.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-tools.svg",
       "createdAt": "2026-12-05T11:15:00.000Z",
       "updatedAt": "2026-12-05T11:15:00.000Z",
       "status": "published",
@@ -91,7 +91,7 @@
         "随想",
         "生活"
       ],
-      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk.svg",
       "createdAt": "2026-11-29T23:05:00.000Z",
       "updatedAt": "2026-11-29T23:05:00.000Z",
       "status": "published",

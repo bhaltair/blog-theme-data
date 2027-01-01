@@ -4,7 +4,7 @@
   "description": "一个记录技术实践、阅读心得与生活碎片的角落。慢一点写，认真一点想。",
   "author": {
     "name": "bhaltair",
-    "avatar": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/avatar.svg",
+    "avatar": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/avatar.svg",
     "bio": "程序员，偶尔写点东西。喜欢把复杂的系统讲清楚，也喜欢在深夜泡一杯茶整理一天的思路。",
     "location": "地球 · 深夜书桌前",
     "email": "hello@example.com",
