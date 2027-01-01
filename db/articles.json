@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:47:10.860Z",
+  "updatedAt": "2027-01-01T14:48:36.029Z",
   "items": [
     {
       "id": "art-001",
@@ -11,7 +11,7 @@
         "随想",
         "写作"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing-v2.svg",
       "createdAt": "2026-12-28T10:20:00.000Z",
       "updatedAt": "2026-12-28T10:20:00.000Z",
       "status": "published",
@@ -27,7 +27,7 @@
         "前端",
         "Markdown"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown-v2.svg",
       "createdAt": "2026-12-24T09:00:00.000Z",
       "updatedAt": "2026-12-25T12:30:00.000Z",
       "status": "published",
@@ -43,7 +43,7 @@
         "架构",
         "工具"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud-v2.svg",
       "createdAt": "2026-12-18T15:40:00.000Z",
       "updatedAt": "2026-12-18T15:40:00.000Z",
       "status": "published",
@@ -59,7 +59,7 @@
         "前端",
         "安全"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto-v2.svg",
       "createdAt": "2026-12-12T20:10:00.000Z",
       "updatedAt": "2026-12-13T08:00:00.000Z",
       "status": "published",
@@ -75,7 +75,7 @@
         "工具",
         "前端"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-tools.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-tools-v2.svg",
       "createdAt": "2026-12-05T11:15:00.000Z",
       "updatedAt": "2026-12-05T11:15:00.000Z",
       "status": "published",
@@ -91,7 +91,7 @@
         "随想",
         "生活"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk-v2.svg",
       "createdAt": "2026-11-29T23:05:00.000Z",
       "updatedAt": "2026-11-29T23:05:00.000Z",
       "status": "published",
