@@ -11,5 +11,5 @@
   <rect width="1600" height="900" fill="url(#dots)"/>
   <rect x="160" y="280" width="880" height="10" rx="5" fill="#f8fafc" opacity="0.12"/><rect x="184" y="342" width="790" height="10" rx="5" fill="#f8fafc" opacity="0.21"/><rect x="208" y="404" width="700" height="10" rx="5" fill="#f8fafc" opacity="0.3"/><rect x="232" y="466" width="610" height="10" rx="5" fill="#f8fafc" opacity="0.39"/><rect x="256" y="528" width="520" height="10" rx="5" fill="#f8fafc" opacity="0.48"/><rect x="280" y="590" width="430" height="10" rx="5" fill="#f8fafc" opacity="0.57"/><rect x="304" y="652" width="340" height="10" rx="5" fill="#f8fafc" opacity="0.66"/>
   <text x="140" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" letter-spacing="8" fill="#f8fafc" opacity="0.9">01 / WRITING</text>
-  <text x="140" y="820" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#f8fafc" opacity="0.6">博客主题 · 个人笔记</text>
+  <text x="140" y="820" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#f8fafc" opacity="0.6">灯下笔记 · 个人笔记</text>
 </svg>

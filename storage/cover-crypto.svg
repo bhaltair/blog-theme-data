@@ -11,5 +11,5 @@
   <rect width="1600" height="900" fill="url(#dots)"/>
   <circle cx="1120" cy="450" r="120" fill="none" stroke="#ffedd5" stroke-width="2" opacity="0.45"/><circle cx="1120" cy="450" r="198" fill="none" stroke="#ffedd5" stroke-width="2" opacity="0.38"/><circle cx="1120" cy="450" r="276" fill="none" stroke="#ffedd5" stroke-width="2" opacity="0.31"/><circle cx="1120" cy="450" r="354" fill="none" stroke="#ffedd5" stroke-width="2" opacity="0.24"/><circle cx="1120" cy="450" r="432" fill="none" stroke="#ffedd5" stroke-width="2" opacity="0.16999999999999998"/><circle cx="1120" cy="450" r="70" fill="#ffedd5" opacity="0.25"/>
   <text x="140" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" letter-spacing="8" fill="#ffedd5" opacity="0.9">04 / CRYPTO</text>
-  <text x="140" y="820" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#ffedd5" opacity="0.6">博客主题 · 个人笔记</text>
+  <text x="140" y="820" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#ffedd5" opacity="0.6">灯下笔记 · 个人笔记</text>
 </svg>
