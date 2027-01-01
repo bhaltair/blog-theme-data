@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-01T14:22:27.957Z",
+  "items": [
+    {
+      "id": "art-001",
+      "slug": "why-another-blog",
+      "title": "开始写作：为什么我又搭了一个博客",
+      "summary": "在信息流越来越短的时代，重新给自己留一块可以慢慢写字、慢慢读的地方。",
+      "tags": [
+        "随想",
+        "写作"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing.svg",
+      "createdAt": "2026-12-28T10:20:00.000Z",
+      "updatedAt": "2026-12-28T10:20:00.000Z",
+      "status": "published",
+      "pinned": true,
+      "content": "## 又建了一个博客\n\n每隔一两年，我都会冒出「重新搭个博客」的念头。这次没有犹豫太久，因为它不只是一次技术练习，更像给自己的思考留一个**不会消失的抽屉**。\n\n社交平台很好，但它们天生鼓励即时反馈：一个表情、一句反驳、三秒划走。而有些想法需要更长的时间才能成形，需要允许自己写得笨拙一点、慢一点。\n\n> 写作不是把想好的东西记下来，而是借由书写把想法慢慢想清楚。\n\n### 这次想做的几件事\n\n- [x] 用 Markdown 写作，content 与表现分离\n- [x] 把文章放在云端数据仓库，随时可以导出与版本回溯\n- [x] 图片与附件上传云端存储，不为难本地目录\n- [x] 登录认证后即可在浏览器里直接编辑与发布\n- [ ] 坚持写满一整年（加油）\n\n### 关于「博客主题」\n\n站点的名字就叫「博客主题」。听起来像占位符，其实挺合适：主题是会慢慢长出来的，先有地方落笔，才有后来的风格。\n\n如果你想看看这座站点的技术底细，可以从 [把 Markdown 渲染做到舒服](/post/comfortable-markdown-rendering) 和 [云端数据仓库](/post/git-as-cloud-database) 两篇读起。也欢迎先下载一份 [写作清单示例附件](https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/checklist.md) 当作小礼物。\n\n最后，愿我们都能在喧嚣里保留一点安静表达的能力。"
+    },
+    {
+      "id": "art-002",
+      "slug": "comfortable-markdown-rendering",
+      "title": "把 Markdown 渲染做到舒服，需要注意哪些细节",
+      "summary": "从代码高亮、目录锚点到 XSS 防护，拆解一个好用阅读器的实现清单。",
+      "tags": [
+        "前端",
+        "Markdown"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown.svg",
+      "createdAt": "2026-12-24T09:00:00.000Z",
+      "updatedAt": "2026-12-25T12:30:00.000Z",
+      "status": "published",
+      "pinned": false,
+      "content": "## Markdown 只是起点\n\n把 Markdown 转成 HTML 只需要一行代码，但让读者「读得舒服」却是一堆细节的叠加。\n\n### 1. 排版与节奏\n\n正文行高建议落在 `1.75 ~ 1.9`，单行宽度控制在 `65 ~ 75ch`。中文尤其需要段间距，否则大段文字会糊成一片。\n\n| 元素 | 建议值 | 原因 |\n| --- | --- | --- |\n| 正文字号 | 16px | 长时间阅读不疲劳 |\n| 行高 | 1.85 | 给中文留呼吸感 |\n| 段落间距 | 1.2em | 区分思路单元 |\n| 代码字号 | 14px | 与正文形成层级 |\n\n### 2. 代码块要能看懂、能复制\n\n带语言标识的高亮是基本礼貌，右上角放一个「复制」按钮更贴心：\n\n```ts\nimport { marked } from 'marked';\nimport DOMPurify from 'dompurify';\n\nexport function renderMarkdown(source: string): string {\n  const raw = marked.parse(source, { gfm: true, breaks: false }) as string;\n  return DOMPurify.sanitize(raw);\n}\n```\n\n### 3. 安全永远排在后面一步\n\nMarkdown 允许嵌入原始 HTML，因此**渲染结果必须消毒**。别把 `DOMPurify` 当成可选项：\n\n> 任何来自云端、评论区或他人编辑的内容，都应默认视为不可信输入。\n\n### 4. 长文需要目录与阅读进度\n\n当文章超过三屏，自动提取 `h2 / h3` 生成侧边目录，并给标题补上稳定的 `id`，读者才能随时定位。配合顶部一条细细的阅读进度条，体验会完整很多。\n\n### 小结\n\n好的阅读体验不靠花哨动效，而是把行宽、留白、对比度、代码与目录这些基础项逐个做对。"
+    },
+    {
+      "id": "art-003",
+      "slug": "git-as-cloud-database",
+      "title": "云端数据仓库：用 Git 托管一份可追溯的内容",
+      "summary": "不申请数据库实例，也能获得带版本历史、缓存加速与原子提交的内容存储。",
+      "tags": [
+        "架构",
+        "工具"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud.svg",
+      "createdAt": "2026-12-18T15:40:00.000Z",
+      "updatedAt": "2026-12-18T15:40:00.000Z",
+      "status": "published",
+      "pinned": false,
+      "content": "## 个人博客需要多复杂的数据库？\n\n认真算一算，个人博客的数据其实非常朴素：一组文章、一份站点配置、一些图片附件。为它维护一套数据库实例和备份策略，有时反而比写作本身更累。\n\n于是我选了一个更轻的方案：**把云端 Git 仓库当作数据库，把 CDN 当作读缓存**。\n\n### 数据分层\n\n```text\ncloud-data (GitHub 仓库)\n├── db/\n│   ├── articles.json   # 文章集合（云数据库表）\n│   ├── profile.json    # 站点与关于页配置\n│   └── auth.json       # 加密后的管理员认证信息\n└── storage/            # 图片与附件（云端对象存储）\n    ├── cover-*.svg\n    └── checklist.md\n```\n\n### 读与写各自的路径\n\n1. **读者读取**：直接从 `raw.githubusercontent.com` 拉取 JSON，配合 CDN 分发图片，没有 API 限流焦虑。\n2. **管理员写入**：登录后在浏览器调用 GitHub Contents API，以一次 commit 原子地替换文件，天然带历史记录与回滚能力。\n\n```bash\n# 读取原始数据\ncurl -s https://raw.githubusercontent.com/bhaltair/blog-theme-data/main/db/articles.json \\\n  | jq '.items | length'\n```\n\n### 这种方案的边界\n\n它不是万能的：不适合高并发写入、不适合需要关系型查询的场景，也不适合多人实时协作。但对于一个「一个人写、很多人读」的博客来说，简单、免费、可迁移，恰恰是最珍贵的特性。\n\n> 最好的架构不是最强大的那个，而是五年后你仍然愿意维护的那个。"
+    },
+    {
+      "id": "art-004",
+      "slug": "web-crypto-auth",
+      "title": "Web Crypto 实战：无服务端也能做可靠的登录认证",
+      "summary": "用 PBKDF2 与 AES-GCM 保护云端写入凭据，理清「能做什么」与「不能做什么」。",
+      "tags": [
+        "前端",
+        "安全"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto.svg",
+      "createdAt": "2026-12-12T20:10:00.000Z",
+      "updatedAt": "2026-12-13T08:00:00.000Z",
+      "status": "published",
+      "pinned": false,
+      "content": "## 问题从哪儿来\n\n静态站点要写入云端数据，总得有一把「钥匙」。如果把 token 明文塞进前端代码，任何访问者按一下 F12 就能拿走它——这显然不行。\n\n我的做法是：**用管理员密码派生密钥，把写入凭据加密后再放到公开仓库里**。\n\n### 加密流程\n\n```text\n管理员密码 + 随机 salt\n        │  PBKDF2-SHA256 (600,000 次迭代)\n        ▼\n   32 字节 AES 密钥\n        │  AES-256-GCM 加密 (随机 12 字节 IV)\n        ▼\n   auth.json 中的 ciphertext + tag\n```\n\n登录时，浏览器用输入的密码重新派生密钥并尝试解密。AES-GCM 自带完整性校验：密码错误会直接解密失败，不需要额外存储密码哈希；解密成功后才在**内存**里取出云端写入 token。\n\n### 关键实现\n\n```ts\nconst keyMaterial = await crypto.subtle.importKey(\n  'raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']\n);\nconst key = await crypto.subtle.deriveKey(\n  { name: 'PBKDF2', salt, iterations: 600000, hash: 'SHA-256' },\n  keyMaterial,\n  { name: 'AES-GCM', length: 256 },\n  false,\n  ['decrypt']\n);\nconst plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, ciphertext);\n```\n\n### 必须说清楚的边界\n\n- 这是**单管理员的凭据保护**，不是多用户账号系统。\n- 密文公开可见，因此密码强度就是最后一道防线，请务必使用足够长的随机密码。\n- token 本身建议换成仅授权单个仓库的 fine-grained PAT，把影响范围降到最低。\n- 登出时清空内存中的 token；不要把它写进 localStorage。\n\n安全设计最重要的一步，往往是诚实地说出自己保护了什么、没有保护什么。"
+    },
+    {
+      "id": "art-005",
+      "slug": "minimal-frontend-toolkit",
+      "title": "一份克制的前端工具清单（2027 版）",
+      "summary": "删掉用不上的依赖之后，留下的才是真正每天都会打开的那几个。",
+      "tags": [
+        "工具",
+        "前端"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-tools.svg",
+      "createdAt": "2026-12-05T11:15:00.000Z",
+      "updatedAt": "2026-12-05T11:15:00.000Z",
+      "status": "published",
+      "pinned": false,
+      "content": "## 少即是多\n\n曾经我的 `package.json` 里有七十多个依赖，每次升级都像拆盲盒。今年做了一次彻底精简，发现日常真正离不开的其实屈指可数。\n\n### 构建与语言\n\n- **Vite**：启动快、配置少，静态站点的最佳搭档\n- **TypeScript**：把「这个字段到底叫什么」的问题交给编译器\n- **React Router**：路由清晰，HashRouter 对静态托管格外友好\n\n### 内容与样式\n\n- **marked + DOMPurify**：轻量 Markdown 解析与消毒\n- **highlight.js**：按需注册语言，体积可控\n- **CSS 变量**：一套变量同时支撑日间与夜间主题，不必引入庞大样式框架\n\n### 日常小习惯\n\n1. 每加一个依赖前，先问「能不能用 20 行原生代码实现」\n2. 锁文件进了版本库，CI 里用 `npm ci` 保持可复现\n3. 每周花十分钟清掉无用的 devDependencies\n\n```bash\n# 一眼看出哪些依赖没有被直接引用\nnpx depcheck\n```\n\n> 工具应该让人更接近问题本身，而不是更接近工具本身。\n\n这份清单会继续变短。如果你也有类似的「断舍离」经验，欢迎来聊聊。"
+    },
+    {
+      "id": "art-006",
+      "slug": "three-things-slowing-down",
+      "title": "深夜书桌：关于慢下来的三件小事",
+      "summary": "关掉通知、写三行日记、留一段无目的阅读，给忙碌的日子留一点余白。",
+      "tags": [
+        "随想",
+        "生活"
+      ],
+      "cover": "https://cdn.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk.svg",
+      "createdAt": "2026-11-29T23:05:00.000Z",
+      "updatedAt": "2026-11-29T23:05:00.000Z",
+      "status": "published",
+      "pinned": false,
+      "content": "## 一、把通知关掉半小时\n\n我们很少真正「被打断」，更多时候是自己一遍遍去确认有没有被打断。 evenings 里把手机反扣在桌角，半小时后才发现世界并没有因此停转。\n\n## 二、只写三行\n\n不要求自己写长文。今天做了什么、卡在哪里、明天先动哪一步——三行就够。坚持下来，竟比任何效率软件都更有用。\n\n- 今天：把博客的云端读写跑通了\n- 卡住：封面图的配色总差一点意思\n- 明天：先睡觉，配色留给清醒的自己\n\n## 三、读一点没有目的的东西\n\n技术书读多了，容易把阅读也变成 KPI。偶尔翻几页完全用不上的散文或旧杂志，反而会突然解开通宵没想明白的结。\n\n> 留白不是浪费，它是让想法浮上来的水面。\n\n夜深了，茶也凉了。就写到这里吧。"
+    }
+  ]
+}
