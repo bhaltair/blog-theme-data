@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:48:36.029Z",
+  "updatedAt": "2027-01-02T05:18:39.840Z",
   "items": [
     {
       "id": "art-001",
@@ -11,12 +11,12 @@
         "随想",
         "写作"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing-v2.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-writing-v3.svg",
       "createdAt": "2026-12-28T10:20:00.000Z",
       "updatedAt": "2026-12-28T10:20:00.000Z",
       "status": "published",
       "pinned": true,
-      "content": "## 又建了一个博客\n\n每隔一两年，我都会冒出「重新搭个博客」的念头。这次没有犹豫太久，因为它不只是一次技术练习，更像给自己的思考留一个**不会消失的抽屉**。\n\n社交平台很好，但它们天生鼓励即时反馈：一个表情、一句反驳、三秒划走。而有些想法需要更长的时间才能成形，需要允许自己写得笨拙一点、慢一点。\n\n> 写作不是把想好的东西记下来，而是借由书写把想法慢慢想清楚。\n\n### 这次想做的几件事\n\n- [x] 用 Markdown 写作，content 与表现分离\n- [x] 把文章放在云端数据仓库，随时可以导出与版本回溯\n- [x] 图片与附件上传云端存储，不为难本地目录\n- [x] 登录认证后即可在浏览器里直接编辑与发布\n- [ ] 坚持写满一整年（加油）\n\n### 关于「灯下笔记」\n\n取名「灯下笔记」，是因为这些文字大多写在夜里：一盏灯、一杯茶、一台笔记本。白天处理完各种具体的事，到了晚上才终于有空把零散的念头摊开来，慢慢整理成能留下来的句子。\n\n如果你想看看这座站点的技术底细，可以从 [把 Markdown 渲染做到舒服](/post/comfortable-markdown-rendering) 和 [云端数据仓库](/post/git-as-cloud-database) 两篇读起。也欢迎先下载一份 [写作清单示例附件](https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/checklist.md) 当作小礼物。\n\n最后，愿我们都能在喧嚣里保留一点安静表达的能力。"
+      "content": "## 又建了一个博客\n\n每隔一两年，我都会冒出「重新搭个博客」的念头。这次没有犹豫太久，因为它不只是一次技术练习，更像给自己的思考留一个**不会消失的抽屉**。\n\n社交平台很好，但它们天生鼓励即时反馈：一个表情、一句反驳、三秒划走。而有些想法需要更长的时间才能成形，需要允许自己写得笨拙一点、慢一点。\n\n> 写作不是把想好的东西记下来，而是借由书写把想法慢慢想清楚。\n\n### 这次想做的几件事\n\n- [x] 用 Markdown 写作，content 与表现分离\n- [x] 把文章放在云端数据仓库，随时可以导出与版本回溯\n- [x] 图片与附件上传云端存储，不为难本地目录\n- [x] 登录认证后即可在浏览器里直接编辑与发布\n- [ ] 坚持写满一整年（加油）\n\n### 关于「上下文」\n\n取名「上下文」，既是模型里的 context，也是生活与技术的上下文：把零散的输入放进同一段窗口，慢慢推演出属于自己的判断。\n\n这两年 AI 改变了很多写代码的细节，但并没有替人省掉「想清楚要什么」这一步。所以这里会多写一些与模型协作、上下文工程和工程取舍有关的记录，也保留一点与效率无关的随想。\n\n如果你想看看这座站点的技术底细，可以从 [把 Markdown 渲染做到舒服](/post/comfortable-markdown-rendering) 和 [云端数据仓库](/post/git-as-cloud-database) 两篇读起。也欢迎先下载一份 [写作清单示例附件](https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/checklist.md) 当作小礼物。\n\n最后，愿我们都能在喧嚣里保留一点安静表达的能力。"
     },
     {
       "id": "art-002",
@@ -27,7 +27,7 @@
         "前端",
         "Markdown"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown-v2.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-markdown-v3.svg",
       "createdAt": "2026-12-24T09:00:00.000Z",
       "updatedAt": "2026-12-25T12:30:00.000Z",
       "status": "published",
@@ -43,7 +43,7 @@
         "架构",
         "工具"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud-v2.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-cloud-v3.svg",
       "createdAt": "2026-12-18T15:40:00.000Z",
       "updatedAt": "2026-12-18T15:40:00.000Z",
       "status": "published",
@@ -59,7 +59,7 @@
         "前端",
         "安全"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto-v2.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-crypto-v3.svg",
       "createdAt": "2026-12-12T20:10:00.000Z",
       "updatedAt": "2026-12-13T08:00:00.000Z",
       "status": "published",
@@ -68,19 +68,19 @@
     },
     {
       "id": "art-005",
-      "slug": "minimal-frontend-toolkit",
-      "title": "一份克制的前端工具清单（2027 版）",
-      "summary": "删掉用不上的依赖之后，留下的才是真正每天都会打开的那几个。",
+      "slug": "working-with-ai-code",
+      "title": "和 AI 一起写代码：一份克制的协作清单",
+      "summary": "模型能很快给出答案，但把问题说清楚、把结果验收好，依然是人自己的工作。",
       "tags": [
-        "工具",
-        "前端"
+        "AI",
+        "工具"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-tools-v2.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-ai-v3.svg",
       "createdAt": "2026-12-05T11:15:00.000Z",
-      "updatedAt": "2026-12-05T11:15:00.000Z",
+      "updatedAt": "2026-12-06T09:40:00.000Z",
       "status": "published",
       "pinned": false,
-      "content": "## 少即是多\n\n曾经我的 `package.json` 里有七十多个依赖，每次升级都像拆盲盒。今年做了一次彻底精简，发现日常真正离不开的其实屈指可数。\n\n### 构建与语言\n\n- **Vite**：启动快、配置少，静态站点的最佳搭档\n- **TypeScript**：把「这个字段到底叫什么」的问题交给编译器\n- **React Router**：路由清晰，HashRouter 对静态托管格外友好\n\n### 内容与样式\n\n- **marked + DOMPurify**：轻量 Markdown 解析与消毒\n- **highlight.js**：按需注册语言，体积可控\n- **CSS 变量**：一套变量同时支撑日间与夜间主题，不必引入庞大样式框架\n\n### 日常小习惯\n\n1. 每加一个依赖前，先问「能不能用 20 行原生代码实现」\n2. 锁文件进了版本库，CI 里用 `npm ci` 保持可复现\n3. 每周花十分钟清掉无用的 devDependencies\n\n```bash\n# 一眼看出哪些依赖没有被直接引用\nnpx depcheck\n```\n\n> 工具应该让人更接近问题本身，而不是更接近工具本身。\n\n这份清单会继续变短。如果你也有类似的「断舍离」经验，欢迎来聊聊。"
+      "content": "## 先给上下文，再谈提示词\n\n一开始用 AI 写代码，我总在琢磨「怎么说得更像prompt」。后来发现，绝大多数效果差异并不来自措辞技巧，而是**有没有把上下文给够**：项目结构、已有约定、边界条件、不能改动的部分。\n\n一段好的委托大概长这样：\n\n```text\n目标：给文章列表加上按标签筛选\n约束：不引入新依赖；沿用现有 CSS 变量；保持 URL 可分享\n上下文：src/pages/HomePage.tsx 已维护 tagCounts；路由使用 HashRouter\n验收：点击标签后列表更新，刷新页面仍保持筛选\n```\n\n### 我常做的四件事\n\n| 阶段 | 人负责 | AI 负责 |\n| --- | --- | --- |\n| 定义问题 | 明确目标、约束与验收标准 | 追问遗漏的边界条件 |\n| 方案探索 | 比较取舍、决定架构 | 快速列出可行方案与样板代码 |\n| 实现 | 拆小任务、逐段审查 | 生成初稿、补齐样板、写测试 |\n| 验收 | 跑构建、读 diff、承担最终责任 | 解释改动、定位回归 |\n\n### 三条不太舒服但很有用的习惯\n\n1. **一次只改一处**：让 AI 同时重构五个文件，成本和风险都会指数级上升\n2. **要求它先说计划再动手**：计划里往往能看出它有没有误解需求\n3. **不把「看起来对」当通过**：编译通过、类型通过、页面上真的跑通，是三件不同的事\n\n> AI 像一位读得很快、记性很好、但不太了解你为什么这么做的搭档。上下文给得越诚实，它帮得越多。\n\n### 一点边界感\n\n我更愿意把 AI 当成放大器而非替代品：它能放大清晰的判断，也会放大模糊的想法。写作与工程里真正稀缺的，始终是**知道自己要什么、以及为什么**。"
     },
     {
       "id": "art-006",
@@ -91,12 +91,28 @@
         "随想",
         "生活"
       ],
-      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk-v2.svg",
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-desk-v3.svg",
       "createdAt": "2026-11-29T23:05:00.000Z",
       "updatedAt": "2026-11-29T23:05:00.000Z",
       "status": "published",
       "pinned": false,
       "content": "## 一、把通知关掉半小时\n\n我们很少真正「被打断」，更多时候是自己一遍遍去确认有没有被打断。 evenings 里把手机反扣在桌角，半小时后才发现世界并没有因此停转。\n\n## 二、只写三行\n\n不要求自己写长文。今天做了什么、卡在哪里、明天先动哪一步——三行就够。坚持下来，竟比任何效率软件都更有用。\n\n- 今天：把博客的云端读写跑通了\n- 卡住：封面图的配色总差一点意思\n- 明天：先睡觉，配色留给清醒的自己\n\n## 三、读一点没有目的的东西\n\n技术书读多了，容易把阅读也变成 KPI。偶尔翻几页完全用不上的散文或旧杂志，反而会突然解开通宵没想明白的结。\n\n> 留白不是浪费，它是让想法浮上来的水面。\n\n夜深了，茶也凉了。就写到这里吧。"
+    },
+    {
+      "id": "art-007",
+      "slug": "context-engineering-notes",
+      "title": "上下文工程：比提示词更重要的事",
+      "summary": "当模型能力越来越接近，决定输出质量的往往是「给它看了什么」而不是「怎么命令它」。",
+      "tags": [
+        "AI",
+        "架构"
+      ],
+      "cover": "https://fastly.jsdelivr.net/gh/bhaltair/blog-theme-data@main/storage/cover-context-v3.svg",
+      "createdAt": "2026-12-30T21:10:00.000Z",
+      "updatedAt": "2026-12-30T21:10:00.000Z",
+      "status": "published",
+      "pinned": false,
+      "content": "## 从「咒语」到「供给」\n\n早期大家热衷于收集提示词模板，仿佛找到一句神奇的话，模型就会突然变聪明。用得久了才发现：**提示词决定语气，上下文决定事实**。\n\n所谓上下文工程，是把「模型需要知道什么」当成一项系统设计来做：该放什么、不该放什么、按什么顺序放、什么时候压缩、什么时候重新取。\n\n### 一个最小可用的上下文分层\n\n```text\n1. 稳定层：项目约定、技术栈、编码风格（长期不变）\n2. 任务层：本次目标、验收标准、禁止事项\n3. 证据层：相关文件内容、报错日志、测试输出\n4. 状态层：已完成步骤与待办（多轮协作时滚动更新）\n```\n\n把稳定层和任务层写进项目里的 `AGENTS.md` 或 `CLAUDE.md`，比每次对话重敲一遍省心得多。\n\n### 三个容易踩的坑\n\n- **堆料不等于清楚**：把整个仓库塞进窗口，反而会淹没真正的约束\n- **过期上下文更危险**：改动之后没更新说明，模型会一本正经地依据旧事实写代码\n- **缺少反馈闭环**：不跑测试、不贴报错，模型只能继续猜\n\n| 做法 | 短期成本 | 长期收益 |\n| --- | --- | --- |\n| 每次重新描述背景 | 低 | 低，且容易遗漏 |\n| 维护一份项目约定文件 | 中 | 高，团队成员都能复用 |\n| 把验收命令写进任务 | 低 | 高，显著减少返工 |\n\n### 这和写博客有什么关系\n\n其实一模一样：一篇好文章，也是把足够的上下文交给读者——问题从哪来、尝试过什么、为什么这样取舍。模型与读者都需要被认真对待。\n\n> 与其不断优化「怎么问」，不如先想清楚「该让它看见什么」。"
     }
   ]
 }
